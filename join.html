@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Join or renew your membership with Friends of Redington Pass, or volunteer for the spring 2027 cleanup."
+    />
+    <meta name="theme-color" content="#5b6b3a" />
+    <title>Join Us | Friends of Redington Pass</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+      <a class="logo" href="index.html">Friends of Redington Pass</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        Menu
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about-pass.html">The Pass</a></li>
+          <li><a href="about-us.html">About Us</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="join.html" aria-current="page">Join Us</a></li>
+          <li><a href="links.html">Links</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <div class="page-title"><h1>Join or Renew</h1></div>
+
+      <section class="content" id="signup">
+        <h2>Become a member</h2>
+        <p>
+          Everyone who uses the Pass is welcome: hikers, bikers, riders,
+          hunters, ranchers, neighbors, and more. Members are added to our email
+          list for updates and event notices, and can unsubscribe at any time.
+          Membership dues are due by December 31. Members must pay dues by then
+          to take part in the January election.
+        </p>
+
+        <form
+          class="form form-wide"
+          action="https://formspree.io/f/YOUR_FORM_ID"
+          method="POST"
+        >
+          <fieldset>
+            <legend>Annual membership (tax deductible)</legend>
+            <div class="levels">
+              <label class="level">
+                <span class="level-name">Individual</span>
+                <span class="level-price">$35</span>
+                <span class="level-note">per year</span>
+                <input
+                  type="radio"
+                  name="level"
+                  value="individual-35"
+                  required
+                />
+              </label>
+              <label class="level">
+                <span class="level-name">Voting</span>
+                <span class="level-price">$100</span>
+                <span class="level-note">per year</span>
+                <input type="radio" name="level" value="voting-100" />
+              </label>
+              <label class="level">
+                <span class="level-name">Organizational</span>
+                <span class="level-price">$200</span>
+                <span class="level-note">per year</span>
+                <input type="radio" name="level" value="organizational-250" />
+              </label>
+            </div>
+          </fieldset>
+
+          <label
+            >Or specify a donation amount (optional)
+            <input
+              type="text"
+              name="donation"
+              inputmode="decimal"
+              placeholder="$"
+            />
+          </label>
+          <label
+            >Name
+            <input type="text" name="name" autocomplete="name" required />
+          </label>
+          <label
+            >Organization name (organizational members)
+            <input
+              type="text"
+              name="organization"
+              autocomplete="organization"
+            />
+          </label>
+          <label
+            >Email
+            <input type="email" name="email" autocomplete="email" required />
+          </label>
+          <label
+            >Phone (optional)
+            <input type="tel" name="phone" autocomplete="tel" />
+          </label>
+          <fieldset>
+            <legend>I'm also interested in</legend>
+            <label
+              ><input type="checkbox" name="interest" value="spring-cleanup" />
+              Volunteering for the spring 2027 cleanup</label
+            >
+            <label
+              ><input type="checkbox" name="interest" value="committee" />
+              Joining the planning committee</label
+            >
+            <label
+              ><input type="checkbox" name="interest" value="cleanups" /> Future
+              cleanups</label
+            >
+            <label
+              ><input type="checkbox" name="interest" value="newsletter" />
+              Email updates</label
+            >
+            <label
+              ><input type="checkbox" name="interest" value="other" /> Other
+              ways to help</label
+            >
+          </fieldset>
+          <button class="btn btn-primary" type="submit">Submit</button>
+        </form>
+      </section>
+
+      <section class="content">
+        <h2>Pay dues or donate</h2>
+        <p>To mail your annual membership fee or donation, send a check to:</p>
+        <address>
+          Friends of Redington Pass<br />
+          8987 E. Tanque Verde Road, Suite 309-439<br />
+          Tucson, AZ 85749-9610
+        </address>
+        <p>Please include your name, address, and email address.</p>
+        <p>
+          Online payment instructions go here. FRP is a 501(c)(3) charitable
+          organization.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-col">
+        <h2>Friends of Redington Pass, Inc.</h2>
+        <p>A 501(c)(3) charitable organization.</p>
+      </div>
+      <div class="footer-col">
+        <h2>Contact</h2>
+        <address>
+          <a href="mailto:info@friendsofredingtonpass.org"
+            >info@friendsofredingtonpass.org</a
+          ><br />
+          8987 E. Tanque Verde Road, Suite 309-439<br />
+          Tucson, AZ 85749-9610
+        </address>
+      </div>
+      <p class="copyright">&copy; 2026 Friends of Redington Pass, Inc.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
